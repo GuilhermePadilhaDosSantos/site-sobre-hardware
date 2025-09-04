@@ -1,0 +1,42 @@
+/* Minimalista: preto e branco com tons de cinza, foco em legibilidade */
+:root{--bg:#ffffff;--fg:#0a0a0a;--muted:#666;--accent:#000;--container:1100px}
+body{margin:0;font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; background:var(--bg); color:var(--fg); -webkit-font-smoothing:antialiased; font-size:16px}
+.wrap{max-width:var(--container);margin:0 auto;padding:18px}
+.site-header{border-bottom:1px solid #e6e6e6;background:transparent;position:sticky;top:0;backdrop-filter:blur(6px);z-index:50}
+.header-row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font-weight:600;margin:0;font-size:1.05rem;letter-spacing:.4px}
+.controls{display:flex;align-items:center;gap:8px}
+.search{padding:8px;border:1px solid #ddd;border-radius:8px;background:transparent;color:var(--fg);min-width:180px}
+.ctrl{background:transparent;border:1px solid #ddd;padding:6px 8px;border-radius:8px;cursor:pointer;font-size:0.95rem}
+.nav{display:flex;gap:6px;flex-wrap:wrap;padding:10px 0}
+.nav-btn{background:transparent;border:0;padding:8px 10px;border-radius:8px;cursor:pointer;color:var(--muted);font-size:0.95rem}
+.nav-btn.active{color:var(--fg);border-bottom:2px solid var(--fg);padding-bottom:6px}
+.main{padding:22px 18px}
+.section{display:none}
+.section.active{display:block}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-top:12px}
+.mini-card{border:1px solid #eee;padding:12px;border-radius:8px;background:transparent}
+h2{margin:0 0 12px 0;font-size:1.1rem}
+h3{margin:0 0 6px 0;font-size:0.98rem}
+p,li,dd,dt{line-height:1.5;margin:0 0 10px 0;color:var(--fg);font-size:0.98rem}
+ul{padding-left:18px}
+ol{padding-left:18px}
+.checklist{margin-top:12px;font-size:0.95rem;color:var(--muted)}
+.site-footer{border-top:1px solid #eee;padding:22px;text-align:center;color:var(--muted);font-size:0.9rem}
+
+/* Theme dark */
+.theme-dark{--bg:#0b0b0b;--fg:#efefef;--muted:#9a9a9a;--accent:#fff}
+.theme-light{--bg:#ffffff;--fg:#0a0a0a;--muted:#6b6b6b;--accent:#000}
+
+/* Accessibility focus */
+:focus{outline:2px solid #0002;outline-offset:3px}
+button{font:inherit}
+
+/* Responsive */
+@media(max-width:700px){.brand{font-size:1rem}.search{min-width:100px} .wrap{padding:12px}}
+
+/* Font size controlled via data-font on body */
+body[data-font="14"]{font-size:14px}
+body[data-font="16"]{font-size:16px}
+body[data-font="18"]{font-size:18px}
+body[data-font="20"]{font-size:20px}

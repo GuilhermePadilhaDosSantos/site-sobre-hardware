@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Guia Minimalista de Hardware de PC</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="theme-light" data-font="16">
+<header class="site-header" role="banner">
+  <div class="wrap header-row">
+    <h1 class="brand">Guia de Hardware</h1>
+    <div class="controls" role="toolbar" aria-label="Controles de visualização">
+      <button id="fontDecrease" class="ctrl" aria-label="Diminuir fonte">A‑</button>
+      <button id="fontIncrease" class="ctrl" aria-label="Aumentar fonte">A+</button>
+      <button id="themeToggle" class="ctrl" aria-label="Alternar tema">🌓</button>
+      <input id="search" class="search" type="search" placeholder="Pesquisar..." aria-label="Pesquisar conteúdo" />
+    </div>
+  </div>
+  <nav class="wrap nav" aria-label="Seções do site">
+    <button class="nav-btn active" data-target="overview">Visão Geral</button>
+    <button class="nav-btn" data-target="cpu">CPU</button>
+    <button class="nav-btn" data-target="gpu">GPU</button>
+    <button class="nav-btn" data-target="mobo">Placa‑mãe</button>
+    <button class="nav-btn" data-target="ram">RAM</button>
+    <button class="nav-btn" data-target="storage">Armazenamento</button>
+    <button class="nav-btn" data-target="psu">Fonte (PSU)</button>
+    <button class="nav-btn" data-target="case">Gabinete</button>
+    <button class="nav-btn" data-target="cooling">Refrigeração</button>
+    <button class="nav-btn" data-target="peripherals">Periféricos</button>
+    <button class="nav-btn" data-target="build">Montagem</button>
+    <button class="nav-btn" data-target="faq">FAQ</button>
+  </nav>
+</header>
+
+<main class="wrap main" id="main" role="main" tabindex="-1">
+  <article id="overview" class="section active" aria-labelledby="h-overview">
+    <h2 id="h-overview">Como um PC funciona — visão rápida</h2>
+    <p>Um computador é a combinação de peças que executam tarefas: a <strong>CPU</strong> processa instruções, a <strong>GPU</strong> trata gráficos e cargas paralelas, a <strong>RAM</strong> mantém dados temporários, o <strong>armazenamento</strong> guarda arquivos, a <strong>placa‑mãe</strong> integra tudo, a <strong>fonte</strong> alimenta e a <strong>refrigeração</strong> controla temperaturas.</p>
+    <div class="grid">
+      <section class="mini-card"><h3>CPU</h3><p>Núcleos, threads, frequência e cache.</p></section>
+      <section class="mini-card"><h3>GPU</h3><p>VRAM, consumo e espaço físico.</p></section>
+      <section class="mini-card"><h3>Placa‑mãe</h3><p>Soquete, chipset e slots.</p></section>
+      <section class="mini-card"><h3>RAM</h3><p>Capacidade, velocidade e canais.</p></section>
+      <section class="mini-card"><h3>Armazenamento</h3><p>NVMe, SATA e HDD.</p></section>
+      <section class="mini-card"><h3>Fonte</h3><p>Potência, eficiência e conectores.</p></section>
+    </div>
+  </article>
+
+  <article id="cpu" class="section" aria-labelledby="h-cpu">
+    <h2 id="h-cpu">CPU — Processador</h2>
+    <p>A CPU executa instruções do sistema e programas. Principais elementos:</p>
+    <ul>
+      <li><strong>Núcleos & Threads:</strong> múltiplos ajudam em multitarefa e workloads paralelos.</li>
+      <li><strong>Frequência (GHz):</strong> impacta desempenho em tarefas de thread único.</li>
+      <li><strong>Cache:</strong> L1/L2/L3 reduzem latência de acesso.</li>
+      <li><strong>TDP & Refrigeração:</strong> define requisitos térmicos.</li>
+      <li><strong>Soquete:</strong> compatibilidade física e elétrica com a placa‑mãe.</li>
+    </ul>
+    <p><em>Escolha:</em> para produtividade e render, foque em mais núcleos; para jogos, equilibrar IPC e frequência.</p>
+  </article>
+
+  <article id="gpu" class="section" aria-labelledby="h-gpu">
+    <h2 id="h-gpu">GPU — Placa de Vídeo</h2>
+    <p>Responsável por renderização gráfica e tarefas paralelas (IA, edição). Pontos-chave:</p>
+    <ul>
+      <li><strong>VRAM:</strong> memória onboard; 8–12 GB confortáveis para 1080p/1440p.</li>
+      <li><strong>Conectores:</strong> PCIe, necessidades de alimentação (6/8 pinos ou 12VHPWR).</li>
+      <li><strong>Tamanho:</strong> verificar comprimento e número de slots no gabinete.</li>
+      <li><strong>Recursos:</strong> ray tracing, encoder para streaming, DLSS/FidelityFX.</li>
+    </ul>
+    <p><em>Dica:</em> combine GPU e CPU para evitar gargalos.</p>
+  </article>
+
+  <article id="mobo" class="section" aria-labelledby="h-mobo">
+    <h2 id="h-mobo">Placa‑mãe</h2>
+    <p>A placa‑mãe define compatibilidades e recursos de expansão.</p>
+    <ul>
+      <li><strong>Chipset & Soquete:</strong> definem CPUs suportadas e canais PCIe/USB.</li>
+      <li><strong>Form Factor:</strong> ATX, mATX, Mini‑ITX — afetam número de slots.</li>
+      <li><strong>VRMs:</strong> fases e qualidade afetam estabilidade e overclock.</li>
+      <li><strong>Slots M.2 & SATA:</strong> verifique quantidade e versão (PCIe 3.0 vs 4.0/5.0).</li>
+    </ul>
+  </article>
+
+  <article id="ram" class="section" aria-labelledby="h-ram">
+    <h2 id="h-ram">Memória RAM</h2>
+    <ul>
+      <li><strong>Capacidade:</strong> 16GB mínimo recomendado; 32GB para criadores e multitarefa pesada.</li>
+      <li><strong>Velocidade & Latência:</strong> afetam throughput; use perfis XMP/EXPO quando suportados.</li>
+      <li><strong>Dual/Quad Channel:</strong> kits em pares melhoram desempenho.</li>
+      <li><strong>Compatibilidade:</strong> DDR4 ≠ DDR5; verifique QVL da placa‑mãe.</li>
+    </ul>
+  </article>
+
+  <article id="storage" class="section" aria-labelledby="h-storage">
+    <h2 id="h-storage">Armazenamento</h2>
+    <p>Tipos comuns:</p>
+    <ul>
+      <li><strong>NVMe (M.2):</strong> alta velocidade via PCIe — ideal para SO e apps.</li>
+      <li><strong>SSD SATA:</strong> mais barato que NVMe, ainda muito mais rápido que HDD.</li>
+      <li><strong>HDD:</strong> custo baixo para armazenamento massivo.</li>
+      <li><strong>Endurance:</strong> TBW para cargas de gravação intensas.</li>
+    </ul>
+    <p><em>Organização:</em> SSD para sistema, HDD/SSD secundário para arquivos grandes.</p>
+  </article>
+
+  <article id="psu" class="section" aria-labelledby="h-psu">
+    <h2 id="h-psu">Fonte de Alimentação (PSU)</h2>
+    <ul>
+      <li><strong>Cálculo de Potência:</strong> some consumo do sistema e aplique margem de 20‑30%.</li>
+      <li><strong>Eficiência:</strong> selo 80PLUS (Bronze/Gold/Platinum).</li>
+      <li><strong>Conectores:</strong> ATX 24p, EPS 8p, PCIe 6/8p, SATA power, Molex.</li>
+      <li><strong>Proteções:</strong> OVP, OCP, SCP, OTP recomendadas.</li>
+    </ul>
+    <p>Evite fontes genéricas; prefira marcas com garantia e boas avaliações.</p>
+  </article>
+
+  <article id="case" class="section" aria-labelledby="h-case">
+    <h2 id="h-case">Gabinete</h2>
+    <ul>
+      <li><strong>Compatibilidade:</strong> suporte ao form factor da placa‑mãe e altura do cooler.</li>
+      <li><strong>Fluxo de Ar:</strong> entradas de ar frontais e exaustão traseira/ superior.</li>
+      <li><strong>Espaço para GPU:</strong> verifique comprimento e número de slots.</li>
+      <li><strong>Gestão de Cabos:</strong> passagens e compartimentos para esconder cabos.</li>
+    </ul>
+  </article>
+
+  <article id="cooling" class="section" aria-labelledby="h-cooling">
+    <h2 id="h-cooling">Refrigeração</h2>
+    <ul>
+      <li><strong>Air cooler:</strong> simples, confiável e econômico.</li>
+      <li><strong>AIO (liquida):</strong> desempenho alto em menos espaço, porém manutenção.</li>
+      <li><strong>Ventoinhas:</strong> 120/140mm; curva PWM para balancear ruído e performance.</li>
+      <li><strong>Pasta térmica:</strong> reaplicar ao trocar cooler ou a cada 2–3 anos.</li>
+    </ul>
+  </article>
+
+  <article id="peripherals" class="section" aria-labelledby="h-peripherals">
+    <h2 id="h-peripherals">Periféricos & Monitores</h2>
+    <ul>
+      <li><strong>Monitores:</strong> resolução, taxa de atualização e tipo de painel (IPS/VA/TN/OLED).</li>
+      <li><strong>Teclado e mouse:</strong> switches, ergonomia, polling/DPI.</li>
+      <li><strong>Áudio:</strong> headsets, DACs e amplificadores para áudio de qualidade.</li>
+      <li><strong>Conectividade:</strong> USB, Bluetooth, HDMI, DisplayPort, USB‑C.</li>
+    </ul>
+  </article>
+
+  <article id="build" class="section" aria-labelledby="h-build">
+    <h2 id="h-build">Montagem & Compatibilidade</h2>
+    <ol>
+      <li>Verifique soquete da CPU e lista de compatibilidade da placa‑mãe.</li>
+      <li>Instale CPU, cooler e memória antes de fixar no gabinete (quando possível).</li>
+      <li>Conecte alimentação, proteja cabos e organize por fluxo de ar.</li>
+      <li>Atualize BIOS/UEFI e drivers após o primeiro boot.</li>
+      <li>Faça testes de estabilidade (stress, temperaturas e logs).</li>
+    </ol>
+    <div class="checklist">
+      <label><input type="checkbox" /> Soquete e BIOS compatíveis</label><br/>
+      <label><input type="checkbox" /> Fonte com conectores necessários</label><br/>
+      <label><input type="checkbox" /> GPU cabe no gabinete</label><br/>
+      <label><input type="checkbox" /> SSD instalado no slot correto</label>
+    </div>
+  </article>
+
+  <article id="faq" class="section" aria-labelledby="h-faq">
+    <h2 id="h-faq">FAQ & Glossário</h2>
+    <details><summary>O que é gargalo (bottleneck)?</summary><p>Componente que limita a performance do sistema (ex.: CPU fraca com GPU potente).</p></details>
+    <details><summary>Quantos GB de RAM eu preciso?</summary><p>16GB para uso geral; 32GB para produtividade e jogos mais pesados.</p></details>
+    <h3>Glossário</h3>
+    <dl>
+      <dt>TDP</dt><dd>Thermal Design Power — referência térmica do componente.</dd>
+      <dt>VRM</dt><dd>Módulo regulador de tensão da placa‑mãe.</dd>
+      <dt>PCIe</dt><dd>Interface para GPU e NVMe (várias gerações: x4, x16, etc.).</dd>
+    </dl>
+  </article>
+</main>
+
+<footer class="site-footer wrap" role="contentinfo">
+  <p>Website educacional sobre Hardware de PC — desenvolvido por Guilherme Padilha</p>
+</footer>
+
+<script src="js/app.js" defer></script>
+</body>
+</html>
